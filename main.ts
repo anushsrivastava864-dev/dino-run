@@ -1,5 +1,6 @@
 scene.setBackgroundColor(9)
 
+
 // 1. FLOOR COMMAND: Creates a solid green floor at the bottom
 let floor = sprites.create(image.create(160, 20), SpriteKind.Food)
 floor.image.fill(7)

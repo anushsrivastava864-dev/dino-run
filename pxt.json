@@ -1,5 +1,5 @@
 {
-    "name": "dino run*(",
+    "name": "dino run",
     "description": "",
     "dependencies": {
         "device": "*"
